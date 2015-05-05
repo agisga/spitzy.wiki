@@ -1,4 +1,4 @@
-Spitzy
+# What is spitzy?
 
 ![Spitzy Image](https://raw.githubusercontent.com/agisga/spitzy/master/spitzy.jpg)
 

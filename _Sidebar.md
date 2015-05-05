@@ -1,4 +1,4 @@
-# Introduction
+# [Introduction](https://github.com/agisga/spitzy/wiki/Introduction)
 
 # Initial Value Problems
 
